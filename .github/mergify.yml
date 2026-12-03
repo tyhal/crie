@@ -4,9 +4,9 @@ queue_rules:
   - name: default
     batch_size: 1
     queue_conditions:
-      - status-success=crie-test
-      - status-success=SonarCloud Code Analysis
-      - status-success=GitGuardian Security Checks
+      - check-success=crie-test
+      - check-success=SonarCloud Code Analysis
+      - check-success=GitGuardian Security Checks
       - or:
           - check-success=img-apk-test / docker-build
           - -files~=^img/apk/
