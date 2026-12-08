@@ -2,7 +2,7 @@ module github.com/tyhal/crie
 
 go 1.26.8
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	charm.land/fang/v2 v2.1.0
