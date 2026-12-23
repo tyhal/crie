@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-slim
     steps:
       - name: Set up Homebrew
-        uses: Homebrew/actions/setup-homebrew@adc387859055a3361ce97cd8b835d79563269a3f # main
+        uses: Homebrew/actions/setup-homebrew@3d2e7cbe36ee0f57b6c53c886b8e7a3cdaf26de8 # main
       - name: Configure git
         run: |
           git config --global user.name "github-actions[bot]"
