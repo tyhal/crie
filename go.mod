@@ -9,7 +9,7 @@ require (
 	charm.land/lipgloss/v2 v2.1.2
 	charm.land/log/v2 v2.0.1
 	github.com/containerd/platforms v1.0.0-rc.5
-	github.com/creack/pty v1.1.24
+	github.com/creack/pty v1.1.25
 	github.com/docker/docker v28.5.2+incompatible
 	github.com/go-git/go-git/v6 v6.0.0-beta.2
 	github.com/google/jsonschema-go v0.4.4
